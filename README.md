@@ -6,8 +6,6 @@
 
 ## Demo
 
-🔗 Check out live demo to see more: [Live Demo](http://3.112.181.54:3000/)
-
 ![image](https://hackmd.io/_uploads/rkMpfAyOp.png)
 
 🔑 Demo account and password
