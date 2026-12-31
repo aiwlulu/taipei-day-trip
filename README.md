@@ -8,6 +8,8 @@
 
 ![image](https://hackmd.io/_uploads/rkMpfAyOp.png)
 
+> The hosted demo is no longer running. The account and test card below are for running the project locally. Sign up with this account first, because a new database has no users.
+
 🔑 Demo account and password
 
 | Account   | Password   |
